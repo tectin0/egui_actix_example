@@ -1,0 +1,6 @@
+[serve]
+port = 3422
+
+[[proxy]]
+rewrite = "/backend"
+backend = "http://localhost:8420/"
